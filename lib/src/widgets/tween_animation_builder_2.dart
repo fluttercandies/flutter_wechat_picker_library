@@ -2,7 +2,7 @@
 // Use of this source code is governed by an Apache license that can be found
 // in the LICENSE file.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Bind double [Tween] into animation the builder.
 final class TweenAnimationBuilder2<A, B> extends StatelessWidget {
@@ -31,11 +31,11 @@ final class TweenAnimationBuilder2<A, B> extends StatelessWidget {
       tween: firstTween,
       curve: firstTweenCurve,
       duration: firstTweenDuration,
-      builder: (__, A first, _) => TweenAnimationBuilder<B>(
+      builder: (_, A first, _) => TweenAnimationBuilder<B>(
         tween: secondTween,
         curve: secondTweenCurve,
         duration: secondTweenDuration,
-        builder: (_, B second, __) => builder(context, first, second),
+        builder: (_, B second, _) => builder(context, first, second),
       ),
     );
   }

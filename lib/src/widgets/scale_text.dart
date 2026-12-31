@@ -2,7 +2,7 @@
 // Use of this source code is governed by an Apache license that can be found
 // in the LICENSE file.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Auto-scaling text between [minScaleFactor] and [maxScaleFactor].
 final class ScaleText extends StatelessWidget {

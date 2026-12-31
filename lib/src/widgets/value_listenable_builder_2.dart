@@ -2,7 +2,7 @@
 // Use of this source code is governed by an Apache license that can be found
 // in the LICENSE file.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Bind double [ValueNotifier] into the builder.
 class ValueListenableBuilder2<A, B> extends StatelessWidget {
@@ -23,7 +23,7 @@ class ValueListenableBuilder2<A, B> extends StatelessWidget {
   Widget build(BuildContext context) {
     return ValueListenableBuilder<A>(
       valueListenable: firstNotifier,
-      builder: (_, A first, __) => ValueListenableBuilder<B>(
+      builder: (_, A first, _) => ValueListenableBuilder<B>(
         valueListenable: secondNotifier,
         builder: (BuildContext context, B second, Widget? w) {
           return builder(context, first, second, w);

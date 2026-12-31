@@ -9,13 +9,15 @@ repository: https://github.com/fluttercandies/flutter_wechat_picker_library
 issue_tracker: https://github.com/fluttercandies/flutter_wechat_picker_library/issues
 
 environment:
-  sdk: ^3.4.0
-  flutter: '>=3.22.0'
+  sdk: ^3.12.0
+  flutter: '>=3.44.0'
 
 dependencies:
   flutter:
     sdk: flutter
 
+  cupertino_ui: ^1.0.2
+  material_ui: ^1.2.0
   photo_manager: ^3.0.0
 
 dev_dependencies:
