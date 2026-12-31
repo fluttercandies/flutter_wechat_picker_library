@@ -2,25 +2,23 @@
 // Use of this source code is governed by an Apache license that can be found
 // in the LICENSE file.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Add horizontal and vertical spaces.
 final class Gap extends StatelessWidget {
   const Gap.h(
     double width, {
     super.key,
-    double? height,
+    this._height,
     this.color,
-  })  : _width = width,
-        _height = height;
+  }) : _width = width;
 
   const Gap.v(
     double height, {
     super.key,
-    double? width,
+    this._width,
     this.color,
-  })  : _width = width,
-        _height = height;
+  }) : _height = height;
 
   final double? _width;
   final double? _height;
@@ -43,18 +41,16 @@ class SliverGap extends StatelessWidget {
   const SliverGap.h(
     double width, {
     super.key,
-    double? height,
+    this._height,
     this.color,
-  })  : _width = width,
-        _height = height;
+  }) : _width = width;
 
   const SliverGap.v(
     double height, {
     super.key,
-    double? width,
+    this._width,
     this.color,
-  })  : _width = width,
-        _height = height;
+  }) : _height = height;
 
   final double? _width;
   final double? _height;

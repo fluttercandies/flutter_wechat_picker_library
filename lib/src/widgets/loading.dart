@@ -4,7 +4,7 @@
 
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A loading indicator in WeChat style.
 final class LoadingIndicator extends StatefulWidget {

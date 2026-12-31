@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## Unreleased
+
+**Breaking changes**
+
+* Migrate from `package:flutter/material.dart` and `package:flutter/cupertino.dart` to `material_ui` and `cupertino_ui`.
+  Types such as `ThemeData` in the public API now come from `material_ui`.
+* Bump the minimum Flutter version to 3.44.0.
+
 ## 1.0.7
 
 * Fix color extensions for older Flutter versions.

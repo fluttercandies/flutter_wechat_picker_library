@@ -4,7 +4,7 @@
 
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Common extensions for the [BuildContext].
 extension BuildContextExtension on BuildContext {
